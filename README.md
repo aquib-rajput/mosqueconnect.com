@@ -1,2 +1,1 @@
-# mosqueconnect.com
-The mosque connect website project
+file in making...
